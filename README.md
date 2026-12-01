@@ -1,22 +1,34 @@
-# Hey, I’m Mo
+# Hey, I'm Mo 👋
 
-I’m a Computer Engineering student at the University of South Florida.
+Computer Engineering student at **USF** (Honors College) and AI & Systems Engineering intern at **Advantive**. I build backend, cloud, and AI systems that connect to real-world hardware and data.
 
-I’m interested in hardware, cloud systems, automation, and AI, especially projects that connect software with real world systems.
+Currently seeking **2027 software engineering roles**.
 
-## Stuff I’m into
+## What I'm working on
 
-- Hardware and embedded systems
-- Cloud infrastructure and automation
-- AI tools and backend systems
-- Building useful products
+- **Enterprise AI platform (Advantive):** Python, FastAPI, React, and Azure, with Entra ID SSO and GitHub Actions CI/CD, serving 500+ employees. Its RAG pipeline on Azure AI Search cut information retrieval from 4-5 minutes to under 8 seconds.
+- **AR healthcare platform (STAR Lab, CAMLS):** leading system architecture, including BLE/UWB communication and hardware-software integration, with Tampa General Hospital collaborators.
 
-## Stuff I use
+## Selected projects
 
-**Languages:** Python, C, C++, TypeScript, JavaScript, SQL, Verilog  
-**Tools:** React, Next.js, FastAPI, Azure, Docker, n8n, Git, GitHub, Firebase
+| Project | What it does | Stack |
+|---|---|---|
+| [**Haven**](link) | Real-time rehab platform fusing ESP32 sensor streams and computer vision with safety validation. Won MLH Best Use of TigerData at SwampHacks XII. | Python, ESP32, OpenCV, FastAPI |
+| [**AllVerse**](link) | AI marketplace with 50+ active users and $2,330 in transaction volume. | Next.js, TypeScript, AWS EC2/S3, Stripe |
+| [**Sherpa**](link) | Routing engine using weighted Dijkstra over OpenStreetMap data, optimizing for accessibility, lighting, and safety. | Python, Flask, NetworkX |
+| [**AI PPE Access Gate**](link) | Real-time access control with fail-closed verification. | Python, FastAPI, SQLite, OpenCV |
 
-## Links
+## Tech stack
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-abdelmaksoud-6b416b295/)  
-[Instagram](https://instagram.com/mo_alaax)
+**Languages:** Python · Java · C/C++ · TypeScript · JavaScript · SQL · Verilog
+**Backend:** FastAPI · Node.js · REST APIs · PostgreSQL · MongoDB · SQLite · Firebase
+**Cloud & DevOps:** AWS (EC2, S3) · Azure · Docker · Linux · GitHub Actions · CI/CD
+**Frontend & AI:** React · Next.js · RAG · Azure AI Search · OpenAI API · Claude API
+
+## Beyond code
+
+Founder & President of **CHIP** (USF hardware org, 100+ members) · Treasurer, **Google Developer Group at USF**
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-abdelmaksoud1) · [Email](mailto:momaksoud1@gmail.com)
