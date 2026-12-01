@@ -13,9 +13,9 @@ Currently seeking **2027 software engineering roles**.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Haven**]((https://github.com/MarioSinclair/HackGT)) | Real-time rehab platform fusing ESP32 sensor streams and computer vision with safety validation. Won MLH Best Use of TigerData at SwampHacks XII. | Python, ESP32, OpenCV, FastAPI |
-| [**AllVerse**]((https://github.com/MoMaksoud/All-verse-Lowk)) | AI marketplace with 50+ active users and $2,330 in transaction volume. | Next.js, TypeScript, AWS EC2/S3, Stripe |
-| [**Sherpa**]((https://github.com/MarioSinclair/Sherpa)) | Routing engine using weighted Dijkstra over OpenStreetMap data, optimizing for accessibility, lighting, and safety. | Python, Flask, NetworkX |
+| [**Haven**](https://github.com/MarioSinclair/HackGT) | Real-time rehab platform fusing ESP32 sensor streams and computer vision with safety validation. Won MLH Best Use of TigerData at SwampHacks XII. | Python, ESP32, OpenCV, FastAPI |
+| [**AllVerse**](https://github.com/MoMaksoud/All-verse-Lowk) | AI marketplace with 50+ active users and $2,330 in transaction volume. | Next.js, TypeScript, AWS EC2/S3, Stripe |
+| [**Sherpa**](https://github.com/MarioSinclair/Sherpa) | Routing engine using weighted Dijkstra over OpenStreetMap data, optimizing for accessibility, lighting, and safety. | Python, Flask, NetworkX |
 | [**AI PPE Access Gate**](link) | Real-time access control with fail-closed verification. | Python, FastAPI, SQLite, OpenCV |
 
 ## Tech stack
